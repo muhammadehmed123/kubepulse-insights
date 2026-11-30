@@ -19,6 +19,12 @@ It is not a Kubernetes dashboard, a billing system, or a replacement for a full 
   counts.
 - **Optional AWS billing reports** using AWS Cost Explorer and PostgreSQL.
 
+The overview below groups the project's operator-facing capabilities: health
+reporting, cost estimation, optimization, anomaly detection, API access,
+Prometheus metrics, and optional AWS billing reconciliation.
+
+![Kubernetes Monitor feature overview](feature-overview-diagram.svg)
+
 ## How it fits together
 
 ```mermaid
@@ -37,6 +43,15 @@ flowchart LR
     EC2["AWS EC2 pricing and inventory, optional"] --> BILL
     BILL --> PG["PostgreSQL"]
 ```
+
+The architecture diagram follows data from the Kubernetes API, Metrics Server,
+and pricing providers through collection and analysis to reports, API
+responses, metrics, and alerts. Dashed integrations are optional: Prometheus
+supplies optimizer signals, RabbitMQ receives anomaly events, and AWS Cost
+Explorer provides actual billing data. PostgreSQL can persist snapshot and
+billing history.
+
+![Kubernetes Monitor architecture and data flow](architecture-flow-diagram.svg)
 
 By default, snapshots are kept in an in-memory ring buffer. Set `DATABASE_URL`
 to persist snapshots in PostgreSQL. Actual AWS billing also uses PostgreSQL.

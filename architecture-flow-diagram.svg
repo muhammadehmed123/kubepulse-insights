@@ -1,0 +1,133 @@
+<svg viewBox="0 0 1300 760" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5b6b82"/>
+    </marker>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7f9fc"/>
+      <stop offset="1" stop-color="#eef2f8"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1300" height="760" fill="url(#bg)"/>
+
+  <text x="40" y="48" font-size="26" font-weight="700" fill="#1b2a41">Kubernetes Monitor — Architecture &amp; Data Flow</text>
+  <text x="40" y="74" font-size="14" fill="#5b6b82">Cluster health, cost estimation, optimization and anomaly detection, end to end</text>
+
+  <!-- Sources row -->
+  <g>
+    <rect x="40" y="110" width="200" height="64" rx="10" fill="#1b2a41"/>
+    <text x="140" y="136" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle">Kubernetes API</text>
+    <text x="140" y="155" font-size="11" fill="#b9c4d6" text-anchor="middle">Nodes · Pods · Workloads</text>
+  </g>
+
+  <g>
+    <rect x="280" y="110" width="200" height="64" rx="10" fill="#1b2a41"/>
+    <text x="380" y="136" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle">Metrics Server</text>
+    <text x="380" y="155" font-size="11" fill="#b9c4d6" text-anchor="middle">Live CPU / memory usage</text>
+  </g>
+
+  <g>
+    <rect x="1060" y="110" width="200" height="64" rx="10" fill="#1b2a41"/>
+    <text x="1160" y="136" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle">Pricing Sources</text>
+    <text x="1160" y="155" font-size="11" fill="#b9c4d6" text-anchor="middle">AWS · Azure · GCP · Static</text>
+  </g>
+
+  <!-- Core engine -->
+  <g>
+    <rect x="440" y="240" width="420" height="80" rx="12" fill="#2563eb"/>
+    <text x="650" y="275" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Health &amp; Cost Collection Engine</text>
+    <text x="650" y="298" font-size="12" fill="#dbe6ff" text-anchor="middle">Core orchestration — checks, pricing, aggregation</text>
+  </g>
+
+  <!-- Reports -->
+  <g>
+    <rect x="80" y="380" width="220" height="70" rx="10" fill="#ffffff" stroke="#c7d2e1" stroke-width="1.5"/>
+    <text x="190" y="410" font-size="14" font-weight="600" fill="#1b2a41" text-anchor="middle">Reports</text>
+    <text x="190" y="430" font-size="11" fill="#5b6b82" text-anchor="middle">Text · JSON · HTML</text>
+  </g>
+
+  <!-- API & metrics -->
+  <g>
+    <rect x="340" y="380" width="240" height="70" rx="10" fill="#ffffff" stroke="#c7d2e1" stroke-width="1.5"/>
+    <text x="460" y="408" font-size="14" font-weight="600" fill="#1b2a41" text-anchor="middle">HTTP API &amp; Prometheus</text>
+    <text x="460" y="428" font-size="11" fill="#5b6b82" text-anchor="middle">/api/* endpoints · /metrics</text>
+  </g>
+
+  <!-- Optimizer -->
+  <g>
+    <rect x="620" y="380" width="240" height="70" rx="10" fill="#ffffff" stroke="#c7d2e1" stroke-width="1.5"/>
+    <text x="740" y="408" font-size="14" font-weight="600" fill="#1b2a41" text-anchor="middle">Resource Optimizer</text>
+    <text x="740" y="428" font-size="11" fill="#5b6b82" text-anchor="middle">Idle · over-provisioned · cleanup</text>
+  </g>
+
+  <!-- Time series store -->
+  <g>
+    <rect x="900" y="380" width="240" height="70" rx="10" fill="#ffffff" stroke="#c7d2e1" stroke-width="1.5"/>
+    <text x="1020" y="408" font-size="14" font-weight="600" fill="#1b2a41" text-anchor="middle">Time-Series Store</text>
+    <text x="1020" y="428" font-size="11" fill="#5b6b82" text-anchor="middle">In-memory ring buffer</text>
+  </g>
+
+  <!-- Prometheus optional -->
+  <g>
+    <rect x="620" y="500" width="240" height="64" rx="10" fill="#f4f0ff" stroke="#c9b9f7" stroke-width="1.5" stroke-dasharray="5,3"/>
+    <text x="740" y="528" font-size="13" font-weight="600" fill="#4b2e9e" text-anchor="middle">Prometheus (optional)</text>
+    <text x="740" y="546" font-size="11" fill="#6c4fc4" text-anchor="middle">Network &amp; storage signals</text>
+  </g>
+
+  <!-- Anomaly detector -->
+  <g>
+    <rect x="900" y="500" width="240" height="64" rx="10" fill="#fff4ea" stroke="#f3c38a" stroke-width="1.5"/>
+    <text x="1020" y="528" font-size="13" font-weight="600" fill="#9a4b06" text-anchor="middle">Z-Score Anomaly Detector</text>
+    <text x="1020" y="546" font-size="11" fill="#b06a1d" text-anchor="middle">Flags harmful-direction changes</text>
+  </g>
+
+  <!-- RabbitMQ -->
+  <g>
+    <rect x="960" y="610" width="180" height="56" rx="10" fill="#ffffff" stroke="#c7d2e1" stroke-width="1.5" stroke-dasharray="5,3"/>
+    <text x="1050" y="634" font-size="12" font-weight="600" fill="#1b2a41" text-anchor="middle">RabbitMQ</text>
+    <text x="1050" y="650" font-size="10" fill="#5b6b82" text-anchor="middle">k8s.anomalies topic, optional</text>
+  </g>
+
+  <!-- AWS billing -->
+  <g>
+    <rect x="40" y="500" width="240" height="64" rx="10" fill="#eafaf0" stroke="#9fd9b7" stroke-width="1.5" stroke-dasharray="5,3"/>
+    <text x="160" y="528" font-size="13" font-weight="600" fill="#176b3a" text-anchor="middle">AWS Cost Explorer</text>
+    <text x="160" y="546" font-size="11" fill="#2a8f54" text-anchor="middle">Actual billing data, optional</text>
+  </g>
+
+  <g>
+    <rect x="40" y="610" width="240" height="56" rx="10" fill="#ffffff" stroke="#c7d2e1" stroke-width="1.5"/>
+    <text x="160" y="634" font-size="12" font-weight="600" fill="#1b2a41" text-anchor="middle">PostgreSQL</text>
+    <text x="160" y="650" font-size="10" fill="#5b6b82" text-anchor="middle">Persistent history &amp; billing</text>
+  </g>
+
+  <!-- Arrows -->
+  <path d="M140,174 L140,210 L650,210 L650,240" fill="none" stroke="#5b6b82" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M380,174 L380,210 L650,210" fill="none" stroke="#5b6b82" stroke-width="1.6"/>
+  <path d="M1160,174 L1160,210 L860,210 L860,240" fill="none" stroke="#5b6b82" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <path d="M560,320 L190,320 L190,380" fill="none" stroke="#5b6b82" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M600,320 L460,320 L460,380" fill="none" stroke="#5b6b82" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M700,320 L740,320 L740,380" fill="none" stroke="#5b6b82" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M800,320 L1020,320 L1020,380" fill="none" stroke="#5b6b82" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <path d="M740,500 L740,450" fill="none" stroke="#9a7fd1" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M1020,450 L1020,500" fill="none" stroke="#5b6b82" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M1020,564 L1050,564 L1050,610" fill="none" stroke="#c99a4e" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <path d="M160,500 L160,450" fill="none" stroke="#3fa868" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M160,564 L160,610" fill="none" stroke="#5b6b82" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <!-- Legend -->
+  <g font-size="11" fill="#5b6b82">
+    <rect x="40" y="700" width="14" height="14" fill="#1b2a41"/>
+    <text x="60" y="711">External / cluster sources</text>
+    <rect x="260" y="700" width="14" height="14" fill="#2563eb"/>
+    <text x="280" y="711">Core engine</text>
+    <rect x="400" y="700" width="14" height="14" fill="#ffffff" stroke="#c7d2e1"/>
+    <text x="420" y="711">Internal components</text>
+    <rect x="590" y="700" width="14" height="14" fill="#fff4ea" stroke="#f3c38a"/>
+    <text x="610" y="711">Optional integration</text>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxMGYyNTg5Yi1iMWFlLTQzNzUtODEyZC1lM2RlNGVjNjc5OWEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPmMMezqa0VNX0R9wk6sM20AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2Y2QwYjZhMS01MDdkLTQ3ZTktYTlkOS03OTQxYzk4MDI3ZTFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo3V/+MzpIIKe/FQXZOzD7XgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggZRH6PT9blgGPVVcceSzoQz4OX0L06/a9z4OJLQDJ+nakZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaCCfUPtzaFktBoutzk30ZU8AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIEzjP5Kr6711Bd0xPxGf1o1Yi6fTsWxqpQ9agZ1n/L2OZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GR30Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjEwZjI1ODliLWIxYWUtNDM3NS04MTJkLWUzZGU0ZWM2Nzk5YS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmRiMjQzYzhkLWRkODMtNDhlZi05ZmI4LWNjMWNkMDI5MDZmNnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBlEfo9P1uWAY9VVxx5LOhDPg5fQvTr9r3Pg4ktAMn6dqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg5+OeyE8EI0IvE2SasfwSsWDFW2M6PtC+sDuBdxYI5IKiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgghDV1AKdc6D8VZEsLACFQJIKepcnR+wZmysMbyzuq1gZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQH5oyMKmtzDIvEBG1VQ3ln99csof1vxfPNZ2uD1OPB0LgtY8KhA4YYMNaiK0C9Fujf8zr8oHJJlDYpie+JEC1s0=</c2pa:manifest></metadata></svg>
