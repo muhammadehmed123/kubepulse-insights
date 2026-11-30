@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Kubernetes Monitor
 
 Kubernetes Monitor is a Go application for checking cluster health, estimating
@@ -430,3 +431,7 @@ See the [user guide](docs/USER_GUIDE.md) for a shorter command reference and the
 
 This project is distributed under the Apache License 2.0. See
 [`LICENSE`](LICENSE) for the full text.
+=======
+# kubepulse-insights
+KubePulse Insights is a Go-based Kubernetes monitoring tool for cluster health, pod status, resource usage, and estimated costs. It also provides optimization recommendations, anomaly detection, a JSON API, Prometheus metrics, and optional AWS billing reports.
+>>>>>>> 4bdc5ef3af1273eaeb2d694a6339406413485486
